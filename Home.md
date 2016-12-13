@@ -18,9 +18,9 @@ Welcome to the niha-iot-android-notification-sdk wiki!
 ##### Java library flow
 * as a gradle dependdency
 * able to download from gradle repo
-* Read properties from .properties file
-* Implement Service class
-* Create Notification object from incoming message payload from server
+* Read properties from .Properties file
+* Implement Service class- Start service on first time application starts.
+* Create Notification object from incoming message payload from the server
 * Service should able to establish connection to niha notification Server 
 * Support Google Cloud messaging
 
