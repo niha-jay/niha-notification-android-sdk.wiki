@@ -2,7 +2,12 @@ Welcome to the niha-iot-android-notification-sdk wiki!
 
 ##### Vinay/Shylu: Mobile
 ###### niha-android-notification-sdk ?
-* research on open source server side solution like urban airship
+* research on open source server side solution like urban airship 
+   * **Pusher** -- https://pusher.com/docs/push_notifications
+   * **Pushkin** -- https://github.com/Nordeus/pushkin
+   * **Countly** -- https://count.ly/
+   * **Jeapie** -- https://github.com/Jeapie?tab=repositories
+   * **appanalytics** -- http://appanalytics.io/
 * Urban Airship?
 * GCM, Firebase with our own Server
 * Custom, push notification messages 
@@ -16,7 +21,7 @@ Welcome to the niha-iot-android-notification-sdk wiki!
 * Able to register for the notification on start of the app
 
 ##### Java library flow
-* as a gradle dependdency
+* as a gradle dependency
 * able to download from gradle repo
 * Read properties from .Properties file
 * Implement Service class- Start service on first time application starts.
